@@ -13,15 +13,6 @@ cp -r rapid/rapid_pbd_msgs ~/catkin_ws/src
 # Build the backend
 ## Backend dependencies
 
-The following are catkin packages that will eventually end up in the ROS debs.
-Until then, add them directly to your catkin workspace:
-```
-cd ~/catkin_ws/src
-git clone git@github.com:jstnhuang/moveit_goal_builder.git
-git clone git@github.com:jstnhuang/transform_graph.git
-git clone git@github.com:jstnhuang/surface_perception.git
-```
-
 **MongoDB**
 
 Install `pymongo` version 3.4:
@@ -31,7 +22,7 @@ $ python -c 'import pymongo; print pymongo.version'
 3.4.0
 ```
 
-This fork of `mongodb_store` is necessary to avoid errors:
+This fork of `mongodb_store` is necessary to avoid startup errors (see [strands-project/mongodb_store#196](https://github.com/strands-project/mongodb_store/issues/196)):
 ```
 cd ~/catkin_ws/src
 git clone git@github.com:jstnhuang/mongodb_store.git
