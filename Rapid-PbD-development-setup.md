@@ -26,7 +26,7 @@ git clone git@github.com:jstnhuang/surface_perception.git
 
 Install `pymongo` version 3.4:
 ```
-$ sudo pip install pymongo
+$ sudo pip install pymongo --upgrade
 $ python -c 'import pymongo; print pymongo.version'
 3.4.0
 ```
