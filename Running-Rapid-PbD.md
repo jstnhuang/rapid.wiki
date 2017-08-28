@@ -9,7 +9,7 @@ To run with a simulated robot, follow the steps below.
   - If using Fetch: `roslaunch fetch_gazebo playground.launch`
 - [ ] Websocket and TF republisher: `roslaunch rapid_pbd web_prereqs.launch`
 - [ ] Run MoveIt
-  - If using PR2: `roslaunch pr2_moveit_config move_group.launch`
+  - If using PR2: `roslaunch rapid_pbd pr2_moveit.launch`
   - If using Fetch with IKFast plugin (recommended): `roslaunch rapid_pbd fetch_moveit.launch`
   - If using Fetch and not using the IKFast plugin (not recommended): `roslaunch fetch_moveit_config move_group.launch`
 - [ ] Run Collada server on `localhost:8001`
