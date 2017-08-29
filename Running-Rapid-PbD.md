@@ -17,15 +17,15 @@ To run with a simulated robot, follow the steps below.
   cd ~/local/collada
   caddy
   ```
-- [ ] Publish a point cloud to `/mock_point_cloud`: `rosrun applications publish_saved_cloud ~/data/objects.bag`
+- [ ] Publish a point cloud to `/mock_point_cloud`: `rosrun applications publish_saved_cloud.py ~/data/objects.bag`
 
 **Run Rapid PbD**
 - [ ] Start the program executor
-  - If using PR2: `roslaunch rapid_pbd pr2.launch sim:=true`
-  - If using Fetch: `roslaunch rapid_pbd fetch.launch sim:=true`
+  - If using PR2: `roslaunch rapid_pbd pr2.launch sim:=true --screen`
+  - If using Fetch: `roslaunch rapid_pbd fetch.launch sim:=true --screen`
 - [ ] Start the editor
-  - If using PR2: `roslaunch rapid_pbd editor.launch robot:=pr2`
-  - If using Fetch: `roslaunch rapid_pbd editor.launch robot:=fetch`
+  - If using PR2: `roslaunch rapid_pbd editor.launch robot:=pr2 --screen`
+  - If using Fetch: `roslaunch rapid_pbd editor.launch robot:=fetch --screen`
 - [ ] Run the frontend
   ```
   cd rapid_pbd/frontend
