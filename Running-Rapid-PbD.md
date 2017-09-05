@@ -3,7 +3,6 @@ To run with a simulated robot, follow the steps below.
 # Running with a simulated robot
 **Run the simulation**
 - [ ] `roscore`
-- [ ] Start the robot
 - [ ] Run the simulator:
   - If using PR2: `roslaunch pr2_gazebo pr2_empty_world.launch`
   - If using Fetch: `roslaunch fetch_gazebo playground.launch`
