@@ -35,3 +35,8 @@ To run with a simulated robot, follow the steps below.
 To run Rapid PbD on a real robot, follow the same steps as above, but make changes according to your robot's configuration.
 For example, some robots in the HCR Lab automatically run the websocket server, MoveIt, etc.
 Additionally, the point cloud topic names may be different in simulation.
+
+On the PR2, if `robot_pose_ekf` publishes a tilted transform between `odom_combined` and `base_footprint`, this will cause MoveIt to incorrectly calculate inverse kinematics.
+Using the MoveIt configuration that comes with `rapid_pbd` will solve this problem: `roslaunch rapid_pbd pr2_moveit.launch`.
+If you want to use a different MoveIt configuration, the solution in general is to comment out the virtual joint in the PR2 SRDF.
+Note, however, that doing so will make it impossible to do whole-body planning.
